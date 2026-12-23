@@ -48,6 +48,7 @@ Splitting large graphs into balanced pieces while minimizing the edges cut betwe
 | Streaming Partitioning | [**HeiStream**](https://github.com/KaHIP/HeiStream) | Buffered streaming graph partitioning for graphs that don't fit in memory |
 | Compressed Streaming | [**StreamCPI**](https://github.com/KaHIP/CompressedStreamingGraphPartitioning) | Memory-efficient streaming partitioning via run-length compression |
 | Streaming Hypergraph Part. | [**FREIGHT**](https://github.com/KaHIP/FREIGHT) | Fast one-pass streaming hypergraph partitioning (**SEA 2023 Best Paper**) |
+| Hyperedge-Stream Part. | [**HedgeStream**](https://github.com/KaHIP/HedgeStream) | Streaming hypergraph partitioning directly on hMetis files, in one pass and without conversion |
 
 ### Cuts & Clustering
 
